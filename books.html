@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>All Books — SanskaTots™ | Premium Montessori Learning Books for Kids</title>
-  <meta name="description" content="Browse all SanskaTots™ books. Filter by age, topic, and find the perfect Montessori learning book for your child. Ages 1–6. Made in India." />
+  <meta name="description" content="Browse all SanskaTots™ books. Filter by age, topic, and find the perfect Montessori learning book or 3D paper craft activity for your child. Ages 1–12. Made in India." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.sanskatots.com/books.html" />
   <link rel="icon" type="image/png" href="/images/SanskaTots-logo.png" />
@@ -81,7 +81,7 @@
       <!-- Page Header -->
       <div class="text-center mb-10">
         <h1 class="font-heading text-3xl md:text-4xl font-bold mb-3">Our Books</h1>
-        <p class="text-charcoal/70 max-w-xl mx-auto">Find the perfect learning book for your child. All books are reusable, screen-free, and made in India — now available on both Amazon &amp; Flipkart.</p>
+        <p class="text-charcoal/70 max-w-xl mx-auto">Find the perfect learning book or craft activity for your child. All our books are screen-free and made in India — now available on Amazon &amp; Flipkart.</p>
       </div>
 
       <!-- Search & Filters Bar -->
@@ -114,6 +114,7 @@
                 <option value="">All Ages</option>
                 <option value="1">Age 1+</option>
                 <option value="2">Age 2+</option>
+                <option value="4">Age 4+</option>
               </select>
               <span class="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-charcoal/40">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
@@ -134,6 +135,7 @@
                 <option value="spiritual">Spiritual</option>
                 <option value="mythology">Mythology</option>
                 <option value="geography">Geography</option>
+                <option value="craft">Craft &amp; DIY</option>
               </select>
               <span class="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-charcoal/40">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
@@ -212,6 +214,7 @@
           <li><a href="products/animals-busy-book.html" class="hover:text-saffron transition-colors">Animals Busy Book</a></li>
           <li><a href="products/my-first-world-atlas-book.html" class="hover:text-saffron transition-colors">My First World Atlas Book</a></li>
           <li><a href="products/a-z-english-alphabet-tracing-vocabulary-book.html" class="hover:text-saffron transition-colors">A-Z English Alphabet Tracing &amp; Vocabulary Book</a></li>
+          <li><a href="products/3d-paper-toy-crafts-for-kids.html" class="hover:text-saffron transition-colors">3D Paper Toy Crafts for Kids</a></li>
           <li><a href="products/shlokas-board-book.html" class="hover:text-saffron transition-colors">Shlokas Board Book</a></li>
           <li><a href="products/bhagavad-gita-for-kids.html" class="hover:text-saffron transition-colors">Bhagavad Gita for Kids</a></li>
           <li><a href="products/mythology-busy-book.html" class="hover:text-saffron transition-colors">Mythology Busy Book</a></li>
@@ -255,6 +258,21 @@
   <script>
     // Book data
     const books = [
+      {
+        id: '3d-paper-toy-crafts-for-kids',
+        name: '3D Paper Toy Crafts for Kids',
+        fullName: 'SanskaTots™ 3D Paper Toy Crafts for Kids',
+        badge: 'NEW · CRAFT & DIY',
+        badgeClass: 'bg-saffron text-maroon',
+        image: 'images/3d-paper-toy-crafts-for-kids/1-card.webp',
+        age: 4,
+        topics: ['craft', 'activity'],
+        tags: ['28+ 3D Paper Toys', 'Cut · Fold · Paste', 'Scissors & Glue Included'],
+        url: 'products/3d-paper-toy-crafts-for-kids.html',
+        amazonUrl: null,
+        flipkartUrl: 'https://dl.flipkart.com/dl/3d-paper-toy-crafts-kids-25-cut-fold-paste-models-scissors-glue-stick-stickers-screen-free-diy-craft-kit-boys-girls-age-4-12-years-sanskatots-activity-book-4-12-projects-included/p/itm111bf5d79b83d?pid=9788190337151&lid=LSTBOK9788190337151EIQYBW&_refId=&_appId=CL',
+        sortOrder: -3
+      },
       {
         id: 'a-z-english-alphabet-tracing-vocabulary-book',
         name: 'A-Z English Alphabet Tracing & Vocabulary Book',
@@ -539,7 +557,8 @@
           tracing: 'Tracing & Writing',
           spiritual: 'Spiritual',
           mythology: 'Mythology',
-          geography: 'Geography'
+          geography: 'Geography',
+          craft: 'Craft & DIY'
         };
         filters.push({ label: topicLabels[topic], type: 'topic' });
       }
